@@ -1,0 +1,11 @@
+# Streamlit secrets (API keys, etc.)
+.streamlit/secrets.toml
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
